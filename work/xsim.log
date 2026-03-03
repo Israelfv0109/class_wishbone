@@ -1,0 +1,40 @@
+#-----------------------------------------------------------
+# xsim v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Tue Mar  3 16:32:40 2026
+# Process ID         : 5532
+# Current directory  : /home/israel/class2/work
+# Command line       : xsim -mode tcl -source {xsim.dir/wb_sim/xsim_script.tcl}
+# Log file           : /home/israel/class2/work/xsim.log
+# Journal file       : /home/israel/class2/work/xsim.jou
+# Running On         : MSI
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.3 LTS
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i5-13500H
+# CPU Frequency      : 3187.200 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 8170 MB
+# Swap memory        : 2147 MB
+# Total Virtual      : 10318 MB
+# Available Virtual  : 9825 MB
+#-----------------------------------------------------------
+source xsim.dir/wb_sim/xsim_script.tcl
+# xsim {wb_sim} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+TC 1 y 2 PASS: M0 escribio y leyo S0
+TC 3 y 4 PASS: M0 escribio y leyo S1
+TC 5 y 6 PASS: M1 escribio y leyo S0
+TC 7 DONE: M1 escribio en S1
+TC 8 DONE: Escrituras simultaneas completadas
+TC 9 PASS: Datos simultaneos escritos correctamente
+TC 10 PASS: Lecturas simultaneas correctas
+TC 11 PASS: M0 escribio 4 datos seguidos en S2 (RAM)
+TC 12 PASS: M1 escribio 4 datos seguidos en S2 (RAM)
+$finish called at time : 1425 ns : File "/home/israel/class2/dv/tb_wishbone.sv" Line 194
+exit
+INFO: xsimkernel Simulation Memory Usage: 281488 KB (Peak: 334660 KB), Simulation CPU Usage: 660 ms
+INFO: [Common 17-206] Exiting xsim at Tue Mar  3 16:32:42 2026...

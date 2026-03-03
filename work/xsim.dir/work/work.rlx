@@ -1,0 +1,13 @@
+0.7
+2020.2
+Nov 14 2025
+12:36:23
+/home/israel/class2/dv/tb_wishbone.sv,1772576814,systemVerilog,,,,tb_wishbone,,uvm,../verif,,,,,
+/home/israel/class2/rtl/wb_interconnect.sv,1772149938,systemVerilog,,/home/israel/class2/rtl/wb_master_top.sv,,wb_interconnect,,uvm,../verif,,,,,
+/home/israel/class2/rtl/wb_master.sv,1772574629,systemVerilog,,/home/israel/class2/rtl/wb_mem.sv,,wb_master,,uvm,../verif,,,,,
+/home/israel/class2/rtl/wb_master_top.sv,1772574631,systemVerilog,,/home/israel/class2/rtl/wb_slaves_top.sv,,wb_master_top,,uvm,../verif,,,,,
+/home/israel/class2/rtl/wb_mem.sv,1772574658,systemVerilog,,/home/israel/class2/rtl/wb_ram.sv,,wb_mem,,uvm,../verif,,,,,
+/home/israel/class2/rtl/wb_ram.sv,1772150004,systemVerilog,,/home/israel/class2/rtl/wb_reg.sv,,wb_ram,,uvm,../verif,,,,,
+/home/israel/class2/rtl/wb_reg.sv,1772574683,systemVerilog,,/home/israel/class2/rtl/wb_interconnect.sv,,wb_reg,,uvm,../verif,,,,,
+/home/israel/class2/rtl/wb_slaves_top.sv,1772577135,systemVerilog,,/home/israel/class2/rtl/wishbone_top.sv,,wb_slaves_top,,uvm,../verif,,,,,
+/home/israel/class2/rtl/wishbone_top.sv,1772574444,systemVerilog,,/home/israel/class2/dv/tb_wishbone.sv,,wb_top,,uvm,../verif,,,,,

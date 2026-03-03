@@ -1,0 +1,1 @@
+-debug "typical" --cc_type "sbct" --relax "tb_wishbone" -s "wb_sim" 

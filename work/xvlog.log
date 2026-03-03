@@ -1,0 +1,20 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/israel/class2/rtl/wb_master.sv" into library work
+INFO: [VRFC 10-311] analyzing module wb_master
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/israel/class2/rtl/wb_mem.sv" into library work
+INFO: [VRFC 10-311] analyzing module wb_mem
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/israel/class2/rtl/wb_ram.sv" into library work
+INFO: [VRFC 10-311] analyzing module wb_ram
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/israel/class2/rtl/wb_reg.sv" into library work
+INFO: [VRFC 10-311] analyzing module wb_reg
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/israel/class2/rtl/wb_interconnect.sv" into library work
+INFO: [VRFC 10-311] analyzing module wb_interconnect
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/israel/class2/rtl/wb_master_top.sv" into library work
+INFO: [VRFC 10-311] analyzing module wb_master_top
+INFO: [VRFC 10-311] analyzing module wb_master_top
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'wb_master_top' [/home/israel/class2/rtl/wb_master_top.sv:153]
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/israel/class2/rtl/wb_slaves_top.sv" into library work
+INFO: [VRFC 10-311] analyzing module wb_slaves_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/israel/class2/rtl/wishbone_top.sv" into library work
+INFO: [VRFC 10-311] analyzing module wb_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/israel/class2/dv/tb_wishbone.sv" into library work
+INFO: [VRFC 10-311] analyzing module tb_wishbone
